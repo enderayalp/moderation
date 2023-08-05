@@ -1,1 +1,4 @@
-ChatGpt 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
+Im nächsten Schritt müssen die Parameter der Systemrolle, Temperatur usw. für ChatGPT ausgelagert werden. Eventuell
+sollte man sich noch mit dem Modell beschäftigen, um ChatGPT besser konfigurieren zu können. Das wären dann die
+optionalen Parameter, die aktuell noch ignoriert werden. Im nächsten Schritt muss die Google API angesprochen werden,
+und Text muss in Sprache und umgekehrt umgewandelt werden.
