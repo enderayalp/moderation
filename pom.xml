@@ -17,6 +17,19 @@
         <java.version>20</java.version>
         <openapi>6.0.0</openapi>
     </properties>
+
+    <dependencyManagement>
+        <dependencies>
+            <dependency>
+                <groupId>com.google.cloud</groupId>
+                <artifactId>libraries-bom</artifactId>
+                <version>26.19.0</version>
+                <type>pom</type>
+                <scope>import</scope>
+            </dependency>
+        </dependencies>
+    </dependencyManagement>
+
     <dependencies>
         <dependency>
             <groupId>org.springframework.boot</groupId>
@@ -68,10 +81,10 @@
             <artifactId>junit-jupiter-api</artifactId>
             <version>5.10.0</version>
         </dependency>
-        <!--Nutze nur slf4J Start-->
-
-        <!--Nutze nur slf4J Ende-->
-
+        <dependency>
+            <groupId>com.google.cloud</groupId>
+            <artifactId>google-cloud-texttospeech</artifactId>
+        </dependency>
     </dependencies>
 
     <build>

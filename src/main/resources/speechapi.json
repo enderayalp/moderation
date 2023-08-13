@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "speechconverter-395417",
+  "private_key_id": "ffed84569754610d9be02831c1d30e896ad53944",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvAIBADANBgkqhkiG9w0BAQEFAASCBKYwggSiAgEAAoIBAQC4201RyoXyJiHc\nQm9WEi86a+vcXYYrlvmmrKrS0ddBSRDOmiWnOtor4NiHk/mk12NtkAngegb8q9rM\n9dqMfxjZEzAsQMJEcgEAl4ec/H6HLJOLyP8O8mvH34bGxKm+JXLHMgqYZoODb5Ow\nMwG4whQtPkPxXUukoZFjt7kX8TonO0vyJ7CNPwRtNo5HAGdM3QrpnrSeLE03LjIi\nKjXo6ybPRpZMwJmrRzpJCk0ajmnZlqoKHPIGOUFpLZeqT/GDXvSOQnwGNZI4T1ej\npoOvUlzLAp2ZaC2Dom5mErGSSb1EJ37DDaeveqnDa6RsypdZaa/OHNgtonF5U7mf\nOXescuoxAgMBAAECggEAJUqCPst8+XQ1VPZm+OVKtz2hs07/m8gFXVkMTeKsipxH\ngnIoweNWs07Ux4bzr8wOoAHUaD8drTeq+DlpiPmzxMjA6VB4EDAyYRDwd9wc1z6I\nFkUqJPUFBqliSjNOrc/mp2YCKqvVgHyP/dXQVVn7kYPz11tTgObiCkx8D6cnbNXJ\n9LtrpWTV9dg9KirstAaXFXbkh8sEoWSz6U5+7m/aL6Dra+BX//M4OavZ4uIuovLe\nSXWVKuz9YO2+FFF3KPJSBRRtqWZKK/280xLB4xfvyQjulYk0pOxDCFvNnETzoOuq\n0dKkAcWriqdFri9GVsIA4sShh3zLcKIggCjIVEfw9QKBgQD8kJxFDyIL5HlY0Sug\nVrZEVgwIT1r1olT8d7cVrjPJybPTXv6kNgE0zjMaduYUNTo+wjn6NOMNzeFz0sme\nBryNun/wzpCcPXVaoX6aYSDhEhKcOo3KlVKOBt3rGs35PSMdEkekFiSdNeqr16jw\nlQdUR/rNp7EH6NdC40hWT595fQKBgQC7XvFO4vubAoCrLXpLRzOO7fZT0qEFoIwZ\nKGCPtg+k3tMrFsYq/hPGSgdR4LRaoqH6VjuNuFhXF4HQwvltk3beStAFXtjC/YfA\nEMJdddVzb3Vg+7dNF1rSkXeg20ggEInJYJ56ImM3COuw+2QWT1g2jcRG+8N+Q++m\nW6RJV5exxQKBgFm6OnpiZPMaqW2/aiNdiwV+GGo/Xw5TLKRBF79REz8GNKfMYOUP\n9p++/fLR+O2G93liYVydu2ilEwqmAVDuDcDAWEHB8ShAwVeAdkz8YsTzOb9dIhCt\nuhWRJPgonrKEYNwsKV2HLFzZ0dRZGsDWATOVGupDQCaSNx+hRYq8YOi1AoGATGAl\nCLzpRoQ8oooFIY5Ca+5/zCc9T6fjs5WL1silk9ToStYbrQaoVNl0JmHr4k4MrJhd\n6iTMjaOdXNU9CvdjKrVgGfBRdxoVLasnLyWK/mTeecvhKeFtOgvlsYHw4nEbWSSz\nNKGzw4k1WYz/fUCWepZK/Yw+YcebdjpAu0yjHukCgYAQpi0EaclaTq7jW0laalKz\nkMjCu4jsPk57lVocxaYLGLze360TldRrI38xM0Qe2+60YHpqkt35XC73+vMIDr4l\n2XjnA/q14WnpmKsDRLHXdd2pm/jHszqzXDKWrgN9Ehw735NHDIHCeoxIL1G9kPw3\nKEl19Px+Tevdk1qxSkUz4Q==\n-----END PRIVATE KEY-----\n",
+  "client_email": "spechai@speechconverter-395417.iam.gserviceaccount.com",
+  "client_id": "111479980280663555321",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/spechai%40speechconverter-395417.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}

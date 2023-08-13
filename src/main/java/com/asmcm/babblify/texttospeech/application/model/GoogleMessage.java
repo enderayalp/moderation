@@ -5,6 +5,6 @@ import lombok.Getter;
 
 @Getter
 @Builder
-public class UserMessageResponse {
+public class GoogleMessage {
     private final String content;
 }

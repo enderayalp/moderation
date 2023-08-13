@@ -2,7 +2,7 @@ package com.asmcm.babblify.texttospeech.adapter.in.web.controller;
 
 import com.asmcm.babblify.texttospeech.adapter.in.web.model.UserMessageRequest;
 import com.asmcm.babblify.texttospeech.application.model.UserMessage;
-import com.asmcm.babblify.texttospeech.application.model.UserMessageResponse;
+import com.asmcm.babblify.texttospeech.application.model.UserMessageServiceResponse;
 import com.asmcm.babblify.texttospeech.application.service.UserMessageService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.ResponseEntity;
@@ -20,11 +20,14 @@ public class TextToSpeechController {
     private final UserMessageService userMessageService;
 
     @PostMapping
-    Mono<ResponseEntity<UserMessageResponse>> sendMessage(@RequestBody UserMessageRequest messageRequest){
-        UserMessage message = UserMessage.builder().content(messageRequest.getContent()).build();
-        Mono<UserMessageResponse> response = userMessageService.sendMessage(message);
+    Mono<ResponseEntity<UserMessageServiceResponse>> sendMessage(@RequestBody UserMessageRequest messageRequest) {
+        UserMessage userMessage = UserMessage.builder().content(messageRequest.getContent()).build();
 
-        return response.map(ResponseEntity::ok)
+        return userMessageService.sendMessage(userMessage)
+                .map(userMessageServiceResponse -> ResponseEntity.ok().body(
+                        UserMessageServiceResponse.builder()
+                                .content(userMessageServiceResponse.getContent())
+                                .audio(userMessageServiceResponse.getAudio()).build()))
                 .defaultIfEmpty(ResponseEntity.notFound().build());
     }
 

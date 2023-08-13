@@ -13,7 +13,7 @@ public class ChatGptMessageService {
 
     private final ChatGptPort chatGptPort;
 
-    public Mono<CreateChatCompletionResponse> sendMessage(UserMessage message) {
-        return chatGptPort.sendMessage(message.getContent());
+    public Mono<CreateChatCompletionResponse> sendMessage(UserMessage userMessage) {
+        return chatGptPort.sendMessage(userMessage.getContent());
     }
 }

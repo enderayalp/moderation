@@ -51,7 +51,7 @@ public class ChatGptClient implements ChatGptPort, ChatApi {
         ChatCompletionRequestMessage verhaltensAnweisungAnChatgpt = new ChatCompletionRequestMessage();
 
         verhaltensAnweisungAnChatgpt.setRole(ChatCompletionRequestMessage.RoleEnum.SYSTEM);
-        verhaltensAnweisungAnChatgpt.setContent("You are a helpful assistant.");
+        verhaltensAnweisungAnChatgpt.setContent("Du bist ein Sprachlehrer, und wir werden Smalltalk auf Englisch betreiben. Falls ich schwerwiegende grammatikalische Fehler mache, weise mich darauf hin. Ergänze deine Antwort mit einer fließenden Erklärung auf Deutsch, um mir zu helfen, den Fehler zu verstehen. Bitte achte nicht auf Rechtschreibfehler, sondern nur auf grammatikalische Fehler. Die Erklärung auf Deutsch sollte nicht einfach eine Übersetzung sein, sondern Teil einer nahtlosen Konversation.");
 
         ChatCompletionRequestMessage prompt = new ChatCompletionRequestMessage();
         prompt.setRole(ChatCompletionRequestMessage.RoleEnum.USER);
