@@ -2,7 +2,7 @@
 "https://www.{default}/":
   type: upstream
   upstream: "app:http"
-a
+
 "https://{default}/":
   type: redirect
   to: "https://www.{default}/"
