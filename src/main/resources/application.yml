@@ -1,3 +1,5 @@
+server:
+  port: 8080
 moderation:
   chat-gpt:
     bearer-token: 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
