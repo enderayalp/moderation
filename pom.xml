@@ -14,7 +14,7 @@
     <name>moderation</name>
     <description>Use ChatGPT to filter SocialMedia comments</description>
     <properties>
-        <java.version>20</java.version>
+        <java.version>17</java.version>
         <openapi>6.0.0</openapi>
     </properties>
 
@@ -90,15 +90,35 @@
     <build>
         <plugins>
             <plugin>
+                <groupId>com.google.cloud.tools</groupId>
+                <artifactId>appengine-maven-plugin</artifactId>
+                <version>2.4.4</version>
+                <configuration>
+                    <version>1</version>
+                    <projectId>speechless-backend</projectId>
+                </configuration>
+            </plugin>
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-compiler-plugin</artifactId>
+                <version>3.10.1</version>
+                <configuration>
+                    <source>17</source>
+                    <target>17</target>
+                </configuration>
+            </plugin>
+            <plugin>
                 <groupId>org.springframework.boot</groupId>
                 <artifactId>spring-boot-maven-plugin</artifactId>
                 <configuration>
+                    <mainClass>com.asmcm.speechless.ModerationApplication</mainClass>
                     <excludes>
                         <exclude>
                             <groupId>org.projectlombok</groupId>
                             <artifactId>lombok</artifactId>
                         </exclude>
                     </excludes>
+                    <outputDirectory>${project.basedir}</outputDirectory>
                 </configuration>
             </plugin>
             <plugin>
